@@ -35,7 +35,9 @@ Prep for Class
 
 1. Review Canvas submissions
 
-2. Save 15 minutes at end for documentary (11 mins) and setting up next assignment
+2. You openend up the research articles students were discussing/presenting on the screen. I really enjoyed this process. Super interesting seeing the updated research findings.
+
+3. Save 15 minutes at end for documentary (11 mins) and setting up next assignment
 
 <br>
 
@@ -253,10 +255,19 @@ Bullard et al 2007 ch 4
 
 
 
+
 ## {background-image="Images/background-forest_v3.png" .center}
 
-::: {.r-fit-text}
-**The Environmental Justice Problem: Cases**
+### Therefore, we currently face a substantial, national environmental justice problem 
+
+
+::: notes
+
+*Build an argument on the board using the submitted cases as premises*
+
+<br>
+
+For Each:
 
 1. What is the specific problem?
 
@@ -264,37 +275,35 @@ Bullard et al 2007 ch 4
 
 3. How serious or substantial is the problem?
 
-:::
-    
-::: notes
-
-*ON BOARD: Three Columns*
-
-- Environmental Justice Problem
-- Groups Impacted
-- Size of the Problem
-
-<br>
-
-Let's go around the room to hear each of your pieces of evidence
-
-- We'll track it all on the board using these three categories (or more if we need)
-
-- At this point, just focus on the outcomes you have found, not the causes of them
-
-    - We'll dig into the causal argument on Thursday
-
-<br>
-
-**Questions?**
-
-- Let's go!
+4. How uncertain are these conclusions?
 
 <br>
 
 **SLIDE**: My case (11 mins)
 
+<br>
+
+*Assignment Prompt*
+
+The National Environmental Justice Problem (not local)
+
+Review Chapters 3 and 4 of the Bullard, Mohai, Saha and Wright (2007) report then go find us a news report or piece of published research on the scope of the environmental justice problem as it exists in America today. Specifically, I want your evidence to help us answer two broad questions: What are the primary environmental justice problems we currently face and how substantial are they?
+
+Submit: 1) an APA citation to your evidence, 2) an explanation of how this helps us identify the current environmental justice problems, and 3) an explanation of how this helps us define the scope of the problems
+
+Notes:
+
+- Our interest is in examining the distribution of environmental harms, not just toxic waste, across the various groupings in our society (e.g. race, ethnicity, income, urban vs rural, education, etc)
+
+- NO OVERLAPPING evidence. First-come, first-served.
+
+- Don't focus on Springfield yet, think nationally. We'll do the local community next week.
+
+
+
 :::
+
+
 
 
 
