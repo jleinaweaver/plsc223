@@ -45,6 +45,28 @@ Prep for Class
 
 <br>
 
+**SLIDE**: IDEA Eval day
+
+:::
+
+
+
+## IDEA Evaluations  {background-image="./Images/background-forest_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+[https://drury.campuslabs.com/eval-home/](https://drury.campuslabs.com/eval-home/)
+:::
+
+::: notes
+
+10 mins to complete the course evals
+
+- IFF everyone in class completes the evals before the deadline window closes I will give everyone FIVE points of extra credit on the final
+
+<br>
+
 **SLIDE**: Our last field trip is next week!
 
 :::

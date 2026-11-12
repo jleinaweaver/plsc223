@@ -118,6 +118,8 @@ Let's set up our case study again
 
 - PLAY DOCUMENTARY EPISODE 2, 0:00 - 7:00 (7 mins) to set up the whole thing
 
+    - Clip ends with title card: "Episode Two"
+
 <br>
 
 **SIDE**: Let's make sure we're clear on the scale of the ecological catastrophe
@@ -225,7 +227,10 @@ Let's get your ideas for the premise on the board
 
 
 
-## Chapter 3: Key Ideas {background-image="Images/background-forest_v3.png" .center}
+
+## Chapter 3 {background-image="Images/background-forest_v3.png" .center}
+
+“…the ultimate explanation of the Dust Bowl: the alienation of man from the land, its commercialization, and its consequent abuse”
 
 - Capitalism weakens our national identity
 
@@ -309,13 +314,13 @@ Let's get your ideas for the premise on the board
 
 
 
-## Chapter 5: Key Ideas {background-image="Images/background-forest_v3.png" .center}
+## Chapter 5 {background-image="Images/background-forest_v3.png" .center}
+
+Capitalism teaches us our survival is separate from nature's survival (autonomy and indifference)
 
 - American culture defined by capitalistic ethos.
 
 - Capitalism attaches us to cash, not the earth.
-
-- Capitalism teaches us our survival is separate from nature's survival (autonomy and indifference).
 
 - Capitalism views all resources commercially and imperially.
 
@@ -411,17 +416,15 @@ Let's get your ideas for the premise on the board
 
 
 
-## Chapter 14: Key Ideas {background-image="Images/background-forest_v3.png" .center}
+## Chapter 14 {background-image="Images/background-forest_v3.png" .center}
 
 <br>
+
+Capitalism transforms decision-making in ways that make catastrophes more likely
 
 - Capitalism shortens individual time horizons
 
 - Capitalism creates incentives to ignore science
-
-- BUT, government can pool resources to help us recover from catastrophes
-
-- BUT, government can pool resources to help us invest in science to prevent future catastrophes
 
 ::: notes
 
@@ -472,7 +475,9 @@ Let's give Ken Burns a chance to weigh in on this again
 
 - Our science got better, government helped and the rains returned
 
-- **PLAY Episode 2, documentary clip (7 mins) 1:41:02 - 1:46:41**
+- **PLAY Episode 2, documentary clip (5 mins) 1:41:02 - 1:46:41**
+
+    - *Clip ends with quote from Donald Worster saying we could create a new sahara desert*
 
 <br>
 
@@ -510,11 +515,7 @@ IF NEEDED:
 
 Dauvergne's (2016) *Environmentalism of the Rich*
 
-- Chapter 2
-
-- Chapter 3
-
-- Chapter 4
+- Read Chapters 2 - 4, and
 
 - Submit reflections to Canvas
 

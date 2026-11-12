@@ -207,7 +207,9 @@ This week we will explore part 1 of his book that focuses on globabl unsustainab
 
 - ...
 
-**Therefore, globalization is a modern extension of the destructive imperialism we thought was in our past**
+::: {.r-fit-text}
+**Therefore, globalization is a modern extension of imperialism**
+:::
 
 ::: notes
 
@@ -254,7 +256,9 @@ Go!
 
 - Globalization is frequently as "violent and exploitative" as imperialism
 
-**Therefore, globalization is a modern extension of the destructive imperialism we thought was in our past**
+::: {.r-fit-text}
+**Therefore, globalization is a modern extension of imperialism**
+:::
 
 ::: notes
 
@@ -513,7 +517,15 @@ Groups, this represents one attempt to summarize the key arguments of this chapt
 
 **Is Patagonia showing us how to merge capitalism and environmentalism, or is this just really clever marketing?**
 
-- **Does this campaign make you want to buy more of their stuff? Why or why not?**
+<br>
+
+**Does this campaign make you want to buy more of their stuff? Why or why not?**
+
+<br>
+
+The key here is, it doesn't matter if you believe the CEO of Patagonia is genuine or not
+
+- Dauvergne's argument is that these "green" choices promote consumption and consumption will destroy us
 
 <br>
 

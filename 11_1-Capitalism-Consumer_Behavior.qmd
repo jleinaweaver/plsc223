@@ -37,7 +37,7 @@ Prep for Class
 
 2. Set up the Ken Burns documentary on the Dust Bowl, Episode 1, 0-23:15
 
-3. Try to save 30 mins for the documentary + discussion
+3. Try to save X mins for the documentary + discussion
 
     - Activity 1: Debriefing the field trips and canvas assignments from last week (groups doing good work)
     
@@ -125,13 +125,15 @@ Big picture, let's talk takeaways from visiting the Springfield Community Garden
 ::: {.r-fit-text}
 **Efforts to Promote Environmental Justice in SW MO**
 
-1. Group name
+<br>
 
-2. Problem being targeted?
+Introduce us to the group you found:
 
-3. Action taken?
+- Who are they?
 
-4. How do we get involved?
+- What are they working on?
+
+- How can we get involved with them?
 
 :::
 
@@ -141,7 +143,7 @@ To wrap up our work last week I asked each of you to find us examples of groups 
 
 - Let's take a minute to hear about what you found and how we can help!
 
-- *Go around the room to hear the cases*
+- *Go around the room to hear the cases, YOU pull up the web links on the big screen!*
 
 <br>
 
@@ -210,12 +212,16 @@ So the next section of our class focuses on capitalism as a challenge for Americ
 
 ::: {.r-fit-text}
 **Reflecting on our Behavior as Consumers**
+
+1. Action that does environmental harm?
+
+2. Rationale for this action?
+
+3. Alternative option?
+
+4. Obstacle to adopting the alternative?
+
 :::
-
-<br>
-
-What are the specific decisions you make, things you buy or actions you take on a somewhat regular basis that have the biggest negative impact on the environment?
-
 ::: notes
 
 For today I asked each of you to reflect on your role in this system
@@ -228,7 +234,9 @@ For today I asked each of you to reflect on your role in this system
 
 Let's go around the room to hear about your lives as consumers!
 
-- Go!
+- Step us through your analysis
+
+- *PRESENT and DISCUSS each*
 
 <br>
 
@@ -252,25 +260,28 @@ Think about all you've heard and tell me:
 
 Canvas Assignment: Reflecting on our Behavior as Consumers
 
-What are the specific decisions you make, things you buy or actions you take on a somewhat regular basis that have the biggest negative impact on the environment? If you know that they are harmful, why do you continue to do them? 
+Take a few minutes to reflect on the specific decisions you make, things you buy or actions you take on a somewhat regular basis that have the biggest negative impact on the environment.
+
+1. As simply as possible, describe the action you are taking that you believe has a negative impact on the environment
+2. Explain why you take this action. What is the rationale you use to yourself for doing it?
+3. What is an alternative you could do that would achieve a similar end but with fewer environmental harms?
+4. What specifically keeps you from replacing your action with this alternative?
 
 - Note: This is not an exercise in being judgmental and I am definitely not looking for you to be defensive. The aim here is to identify a series of choices we know are sub-optimal for the environment AND to better understand what leads us to make them.
 
 :::
 
 
-## {background-image="Images/background-forest_v3.png" .center}
-
-**Section 3: Current Challenges in American Environmentalism**
+## Section 3.2: Capitalism {background-image="Images/background-forest_v3.png" .center}
 
 <br>
 
-**3.2 Capitalism: The "Need" for Growth Versus an Exhaustible Environment**
+**The "Need" for Growth Versus an Exhaustible Environment**
 
-- Wk 11 Did American Capitalism Produce a "Dust Bowl"? 
-- Wk 12 Is Global Capitalism (e.g. globalization) Risking Dust Bowls Around the World?
-- Wk 13 Where is the Line Between Impactful Environmental Advocacy and Eco-Terrorism?
-- Wk 14 Has Capitalism Co-opted Environmentalism?
+- Wk 11 Did American capitalism produce a "Dust Bowl"? 
+- Wk 12 Is global capitalism risking dust bowls around the World?
+- Wk 13 Where is the line between impactful environmental advocacy and eco-terrorism?
+- Wk 14 Has capitalism co-opted environmentalism?
 
 ::: notes
 
@@ -306,50 +317,70 @@ Specifically, in this section we'll explore:
 
 ::: notes
 
-Clip package 1 (Episode 1)
+Ok, I'm going to show you three clips (15 minutes or so) to set us up with this case
 
-- 0:00 - 5:07 (5 mins): sets up the whole thing
+- Episode 1
 
-- 7:52 - 17:00 (9 mins): Nature's balance invites use
+- 7:52 - 16:32 (8 mins): Nature's balance invites use + WWI creates demand
+
+- 18:40 - 23:15 (6 mins): Immigrant story + factory farming
+
+- 32:49 - 36:11 (4 mins): Jump ahead to preview the dust storms
 
 <br>
 
-Remember, our focus in this section of the class is on capitalism as a challenge to American environmentalism
+**SLIDE**: The impacted area
+
+:::
+
+
+
+
+## The Dust Bowl {background-image="Images/background-forest_v3.png" .center}
+
+![](Images/12_1-Dust_Bowl_Map_NRCS_SSRA-RAD.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+**First off, is anybody from the areas this map shows were heavily impacted?**
+
+- **Any family there during the Dust Bowl?**
 
 <br>
 
-**What is Ken Burns' argument so far about our capitalist system and its view of our resources / the wilderness?**
+**How does Ken Burns set up the story?**
 
-- (Nature's balance invited our use)
+- **In other words, what is the state of this area as an environment prior to the 1930s?**
+
+<br>
+
 - Nature took a long time to find this balance of wind and the importance of the native grasses
+
 - Congress enlarges Homestead Act and attracts many, many new homesteaders
+
 - Plenty of rain + new public lands for sale leads to capitalist explosion!
+
 - WWI makes wheat super valuable
 
 <br>
 
-Clip package 2 (Episode 1)
-
-- 17:32 - 23:15 (6 mins)
-
-<br>
-
-**Ok, what is the argument being teased in this clip about our relationship to nature?**
+**Which narrative of the wilderness is being embraced prior to the 1930s in this area?**
 
 - (Capitalism as Edenic narrative and Edenic use leads to exploitation!)
-- Immigrants seeking to OWN the land
-- Modern machinery is great for profit! 
-- Farm as factory. 
-- Suitcase farmers. 
-- Government claims we could never use up the soil!
 
 <br>
 
-And where does all of this end up?
+**And how does that play out?**
 
-Clip package 3 (Episode 1)
+- **What is the nature of our exploitation in these counties?**
 
-- 32:49 - 36:11 (4 mins): Jump ahead to preview the dust storms
+- Immigrants seeking to OWN the land for the first time in their lives
+
+- Farm as factory: Modern machinery is great for profit! 
+
+- The suitcase farmers! 
+
+- Government "science": claims we could never use up the soil! The rain follows the plough!
 
 <br>
 
@@ -363,13 +394,12 @@ Clip package 3 (Episode 1)
 
 <br>
 
+::: {.r-fit-text}
+
 1. Read excerpts from Worster's (1979) *Dust Bowl*
 
-    - Chapter 3 (p44-63)
-    - Chapter 5 (p80-98)
-    - Chapter 14 (p210-230)
-
 2. Submit **at least three** key premises to Canvas
+:::
 
 ::: notes
 
