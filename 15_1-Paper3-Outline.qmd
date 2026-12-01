@@ -16,7 +16,7 @@ library(kableExtra)
 
 **Section 4: Analyzing an Environmental Problem**
 
-- Outlining the final paper
+- **Circle up seminar style!**
 
 :::
 
@@ -31,6 +31,8 @@ Prep for Class
 
 1. Review Canvas submissions
 
+2. Circle up the class!
+
 <br>
 
 **SLIDE**: Final prompt
@@ -41,11 +43,13 @@ Prep for Class
 
 ## {background-image="Images/background-forest_v3.png" .center .smaller}
 
+::: {.r-fit-text}
 **Paper 3: Analyzing a Current Environmental Problem**
+:::
 
 <br>
 
-Make an argument that our community needs to address an important, local environmental problem.
+What is an important, local environmental problem that needs to be addressed in our community?
 
 1. Make clear the scope of the problem (e.g. who is being harmed and in what specific ways?)
 2. Make clear why this problem exists (e.g. how do the actions of individuals and/or groups create this problem?)
@@ -102,17 +106,59 @@ Premise 3: What is a relevant policy example that can help us solve the problem 
 
 ::: notes
 
-Ok, I'd like you to get feedback on your outline from EVERYONE in class
+For today I asked each of you to outline the paper
 
-- Go read each other's outlines and make suggestions to improve them
+- **How did that go? Any questions?**
 
-    - Is the macro structure of the paper in good shape?
-    
-    - Is the meso structure of the paper in good shape?
+<br>
 
-    - Do the premises make sense?
+Given your work so far on this project, today I want each of you to tell us the story of your findings through the eyes of the primary cause
 
-    - Is the evidence high quality enough?
+- **SLIDE**: Specifically, I'd like to hear your stakeholder analyses so far
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.incremental}
+
+1. Stakeholder: Who is creating the environmental harm?
+
+2. Action: What specific action creates the harm?
+
+3. Motivation: Why are they taking this action? Goal?
+
+4. Alternative: What is an alternative choice that makes progress towards their goals but would generate less environmental harm?
+
+5. Costs: How costly would it be for them to make this change?
+
+6. Burden: Should the community or the stakeholder pay this cost? Why?
+
+:::
+
+::: notes
+
+**REVEAL x 6**
+
+<br>
+
+I'm going to give you some time to prep
+
+- I'm assuming your work on the outline covers most of this, BUT
+
+- Items 4, 5 and 6 may need a sec
+
+<br>
+
+**Questions on what I'm asking you to do?**
+
+- Let's go!
+
+<br>
+
+*PRESENT and DISCUSS each*
 
 <br>
 
