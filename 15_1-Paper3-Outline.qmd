@@ -18,6 +18,8 @@ library(kableExtra)
 
 - **Circle up seminar style!**
 
+- Connecting our problems to specific stakeholders
+
 :::
 
 <br>

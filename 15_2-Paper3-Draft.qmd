@@ -16,7 +16,9 @@ library(kableExtra)
 
 **Section 4: Analyzing an Environmental Problem**
 
-- Drafting the final paper
+- **Circle up seminar style!**
+
+- Connecting our stakeholders to specific policy solutions
 
 :::
 
@@ -38,13 +40,18 @@ Prep for Class
 :::
 
 
+
+
+
 ## {background-image="Images/background-forest_v3.png" .center .smaller}
 
+::: {.r-fit-text}
 **Paper 3: Analyzing a Current Environmental Problem**
+:::
 
 <br>
 
-Make an argument that our community needs to address an important, local environmental problem.
+What is an important, local environmental problem that needs to be addressed in our community?
 
 1. Make clear the scope of the problem (e.g. who is being harmed and in what specific ways?)
 2. Make clear why this problem exists (e.g. how do the actions of individuals and/or groups create this problem?)
@@ -74,7 +81,7 @@ Due Thurs, Dec 7th at 12:20p
 
 <br>
 
-**SLIDE**: Assignment for today
+**SLIDE**: Last class
 
 :::
 
@@ -83,30 +90,130 @@ Due Thurs, Dec 7th at 12:20p
 ## {background-image="Images/background-forest_v3.png" .center}
 
 ::: {.r-fit-text}
-**For Today: Completed Rough Draft**
+**Paper 3: Analyzing a Current Environmental Problem**
 :::
 
 <br>
 
-Before class you must submit to Canvas a completed rough draft of your final paper. 
+We worked together to ensure:
 
-- All needed components are included (introduction, three premises and a conclusion),
+::: {.incremental}
 
-- All components written as paragraphs, not bullet points, and
+1. You have identified a clear problem to target,
 
-- Includes a bibliography with all cited material
+2. Your first and second premises are logically connected, and
 
+3. Your stakeholder analysis goes below the surface!
+
+:::
 
 ::: notes
 
-Bring a copy printed out or in a format you are comfortable sharing.
+Last class we worked together to ensure that:
 
-- Today I want you to read other people's drafts and them to read yours
+- **REVEAL**: Everyone has a clear problem
+
+- **REVEAL**: You are building a logical argument
+
+    - e.g. your framing of the community problem leads directly to a specific stakeholder whose behavior we want to change
+    
+- **REVEAL**: You are taking your stakeholder's interests seriously
+
+    - THIS is an important way you add critical analysis to the paper without requiring a counter-argument paragraph
+
+    - Thinking more deeply about stakeholder motivations means asking:
+    
+    - WHY the stakeholder creates harm? 
+    
+    - How costly are the alternative choices we want them to consider? 
+    
+    - And how willing are we to suggest that the community should bear some of these costs?
+    
+<br>
+
+I hope that helped.
+
+- I certainly enjoyed hearing from those who were willing to share their work
 
 <br>
 
-Ok, I'd like you to get feedback on your outline from EVERYONE in class
+Today we take our work to the final part of your papers
 
-- Go read each other's drafts and make suggestions to improve them
+- Specifically, let's make sure that the second premise leads logically to the third premise, AND
+
+- Your third premise includes some critical analysis!
+
+- **SLIDE**
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+Tell us a story of environmental policy success targeted at a specific stakeholder
+
+::: {.incremental}
+
+1. Who is the stakeholder this policy targets?
+
+2. What is the problematic action being taken by this stakeholder?
+
+3. How did the policy model change the cost-benefit analysis of the stakeholder?
+
+4. What negatives (unforseen or otherwise) followed the policy? (critical analysis!)
+
+5. Given all of that, do you think we should enact this policy in our community?
+
+:::
+
+::: notes
+
+Ok, in a moment we'll run around the room in order to hear your success stories
+
+- I'd like you to pitch it to us using the following prompts
+
+- **REVEAL x 6**
+
+- **Questions?**
+
+- Take a sec to get ready
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+**SLIDE**: Rough draft time
+
+:::
+
+
+
+
+## For Today: Rough Drafts {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+You must read and give feedback to AT LEAST TWO classmates on their rough drafts
+
+- Is the paper clear?
+
+- Is it logical? (P1 -> P2 -> P3)
+
+- Is it credible? (all facts cited using APA)
+
+- Does it include critical analysis?
+
+::: notes
+
+Time remaining: Share drafts, get and give feedback
+
+- You have to read AT LEAST TWO classmate drafts and then you can get to work on your paper
+
+<br>
+
+After this, if time remains, writing workshop!
 
 :::
